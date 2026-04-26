@@ -33,6 +33,13 @@ const itemSchema = new mongoose.Schema(
       default: "",
       trim: true,
     },
+    
+    percentage: {
+      type: Number,
+      default: 0,
+      min: [0, "Percentage cannot be negative"],
+      max: [100, "Percentage cannot exceed 100"],
+    }
   },
   { timestamps: true }
 );

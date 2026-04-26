@@ -64,6 +64,17 @@ function ItemForm({ initialValues, onSubmit, submitText }) {
         required
       />
 
+      <label>Percentage (%)</label>
+      <input
+        type="number"
+        name="percentage"
+        value={formData.percentage || ""}
+        onChange={handleChange}
+        min="0"
+        max="100"
+      />
+      
+
       <label>Image URL</label>
       <input name="imageUrl" value={formData.imageUrl} onChange={handleChange} />
 
